@@ -48,6 +48,9 @@ html[lang=zh-CN] :is(h1,h2){letter-spacing:.02em;font-weight:600}
 #cv{background:#2058b9;color:white;border-radius:9px;padding:11px 19px;box-shadow:0 5px 14px #194d9a26}
 #cv svg{width:17px}
 #cv:hover{background:#164392}
+#xiaohongshu{min-height:36px}
+#xiaohongshu span{color:white;background:#e51c42;font:700 13px/1.35 "PingFang SC","Microsoft YaHei",sans-serif;padding:4px 7px;letter-spacing:-.02em;border-radius:7px;transition:background .18s}
+#xiaohongshu:hover span{background:#c71637}
 .visual{isolation:isolate;display:grid;place-items:center;transform:translateX(4%)}
 .frame{position:relative;width:clamp(240px,21vw,294px);padding:7px}
 .frame:before,.frame:after{content:'';position:absolute;inset:0;background:#fff;border-radius:22px;z-index:-1;box-shadow:0 18px 46px #133e7726,0 1px 4px #12306918}
@@ -152,9 +155,23 @@ h1{font-size:clamp(37px,10vw,60px);margin:12px 0 19px}h1 small{font-size:.5em;ma
 footer{font-size:12px;margin-top:26px}
 }
 @media(max-width:540px){
-.contact{justify-content:space-between;gap:10px;font-size:clamp(12px,3.4vw,14px)}#cv{font-size:0;gap:0;padding:9px 11px}#cv:after{font-size:13px;content:'CV';margin-left:5px}html[lang=zh-CN] #cv:after{content:'简历'}
+.contact{justify-content:space-between;gap:10px;font-size:clamp(12px,3.4vw,14px)}
 }
 @media(max-width:380px){
 .wrap{width:91%}.brand{font-size:16px}.settings{gap:12px}.contact{font-size:11px;gap:5px}.contact svg{width:14px}#cv{padding:7px}.resources,.grid .resources{gap:12px;font-size:13px}
 }
+@media(max-width:1120px){.contact{column-gap:15px}}
+@media(max-width:1020px) and (min-width:736px), (max-width:540px){
+ .contact{column-gap:10px}#cv{font-size:0;gap:0;padding:9px 11px}#cv:after{font-size:13px;content:'CV';margin-left:5px}html[lang=zh-CN] #cv:after{content:'简历'}
+ #xiaohongshu span{font-size:12px;padding:4px 6px}
+}
+@media(max-width:480px){
+ .contact{font-size:12px;column-gap:6px}.contact a{gap:4px}#cv{padding:8px}
+ .contact svg{width:15px}
+}
+@media(max-width:424px){
+ .contact{font-size:12px}#cv svg,.contact a[href^="mailto"] svg{display:none}#cv:after{margin:0}
+ #xiaohongshu span{font-size:11px;padding:4px 5px}
+}
+@media(max-width:365px){.contact a:not(#cv) svg{display:none}.contact{font-size:11px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
