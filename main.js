@@ -92,7 +92,7 @@ $('.zoomToggle').onclick=toggleZoom;
 $('.prev').onclick=()=>move(-1);
 $('.next').onclick=()=>move(1);
 $('.close').onclick=()=>dialog.close();
-dialog.addEventListener('click',e=>{if(e.target===dialog) dialog.close()});
+dialog.addEventListener('click',e=>{if(e.target===dialog || e.target.closest('a.intern')) dialog.close()});
 dialog.addEventListener('keydown',e=>{
   if(dialog.classList.contains('magnified'))return;
   if(e.key==='ArrowLeft')move(-1);
